@@ -1,7 +1,9 @@
 {
   "name": "yash-mishra",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Personal portfolio site for Yash Mishra — Applied AI Engineer. Vite + React SPA.",
+  "homepage": "https://yash-mishra-seven.vercel.app",
   "type": "module",
   "scripts": {
     "dev": "vite",
